@@ -581,7 +581,7 @@ yarn run dev
 
 ## 👥 Member
 | Name | 최재현 | 김환희 | 변정원 | 김지훈 | 이다윤 |
-|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 | Role | Team Leader, <br>Backend | Backend, DevOps | Backend | Frontend, Design | Backend, Frontend |
-| GitHub | <a href="https://github.com/MacArthur17"><img src="http://img.shields.io/badge/MacArthur17-green?style=social&logo=github"/></a> | <a href="https://github.com/hwanh2"><img src="http://img.shields.io/badge/hwanh2-green?style=social&logo=github"/></a> | <a href="https://github.com/Yeeyahou"><img src="http://img.shields.io/badge/Yeeyahou-green?style=social&logo=github"/></a> | <a href="https://github.com/urous3814"><img src="http://img.shields.io/badge/urous3814-green?style=social&logo=github"/></a> | <a href="https://github.com/Dayun417"><img src="http://img.shields.io/badge/Dayun417-green?style=social&logo=github"/></a> |
+| GitHub | <a href="https://github.com/MacArthur17"><img src="http://img.shields.io/badge/MacArthur17-green?style=social&logo=github"/></a> | <a href="https://github.com/hwanh2"><img src="http://img.shields.io/badge/hwanh2-green?style=social&logo=github"/></a> | <a href="https://github.com/Yeeyahou"><img src="http://img.shields.io/badge/Yeeyahou-green?style=social&logo=github"/></a> | <a href="https://github.com/urous3814"><img src="http://img.shields.io/badge/urous3814-green?style=social&logo=github"/></a> | <a href="https://github.com/YOUR_ID"><img src="http://img.shields.io/badge/YOUR_ID-green?style=social&logo=github"/></a> |
 
